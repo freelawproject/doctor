@@ -9,6 +9,7 @@ import asyncio
 import io
 import os
 import tempfile
+import time
 import unittest
 from pathlib import Path
 
@@ -137,6 +138,17 @@ class SentryScrubTest(unittest.TestCase):
             }
         )
         self.assertNotIn("deadbeef", repr(crumb))
+
+    def test_many_prefixes_scan_in_linear_time(self):
+        # A caller-supplied URL can be long and hold "https://" many
+        # times over. Each must be consumed once, not rescanned from
+        # every prefix: 64 KB of them took about five seconds that way.
+        text = "https://" * 8192
+        started = time.perf_counter()
+        self.assertEqual(
+            scrub_breadcrumb({"data": {"url": text}}), {"data": {"url": text}}
+        )
+        self.assertLess(time.perf_counter() - started, 1.0)
 
 
 class EgressDefaultTest(SimpleTestCase):

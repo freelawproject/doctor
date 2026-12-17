@@ -11,9 +11,12 @@ from typing import Any
 
 REDACTED = "[redacted]"
 
-# Everything after the "?" of a URL: that is where a presigned URL keeps
-# its signature and credential.
-URL_QUERY = re.compile(r"(https?://[^\s\"'<>?#]+)\?[^\s\"'<>]*")
+# A URL, with everything after its "?" in a group of its own: that is
+# where a presigned URL keeps its signature and credential. The query is
+# optional so a URL without one is consumed in a single match; required,
+# every "https://" the scan had run over was tried again as a new start,
+# quadratic in a string of them.
+URL = re.compile(r"(https?://[^\s\"'<>?#]+)(\?[^\s\"'<>]*)?")
 # Values dropped whole, by key: credentials, and the query string that
 # the SDK's HTTP-client breadcrumbs store bare, with no URL in front of
 # it for URL_QUERY to find.
@@ -26,9 +29,16 @@ REDACTED_KEYS = {
 }
 
 
+def _redact_query(match: re.Match[str]) -> str:
+    url = match.group(1)
+    if match.group(2) is None:
+        return url
+    return f"{url}?{REDACTED}"
+
+
 def _scrub(value: Any) -> Any:
     if isinstance(value, str):
-        return URL_QUERY.sub(rf"\1?{REDACTED}", value)
+        return URL.sub(_redact_query, value)
     if isinstance(value, dict):
         return {
             key: (
