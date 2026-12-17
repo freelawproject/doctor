@@ -139,6 +139,14 @@ class SentryScrubTest(unittest.TestCase):
         )
         self.assertNotIn("deadbeef", repr(crumb))
 
+    def test_uppercase_scheme_is_scrubbed(self):
+        # urlparse lowercases the scheme, so this URL passes the egress
+        # check, and the event's request data quotes it as sent.
+        out = scrub_event(
+            {"request": {"data": {"input_url": self.URL.upper()}}}
+        )
+        self.assertNotIn("DEADBEEF", repr(out))
+
     def test_many_prefixes_scan_in_linear_time(self):
         # A caller-supplied URL can be long and hold "https://" many
         # times over. Each must be consumed once, not rescanned from
@@ -166,6 +174,13 @@ class EgressDefaultTest(SimpleTestCase):
             "name-123.s3-accesspoint.us-west-2.amazonaws.com",
             "s3.us-west-2.amazonaws.com",
             "s3.amazonaws.com",
+            "s3.dualstack.us-west-2.amazonaws.com",
+            "bucket.s3-fips.us-west-2.amazonaws.com",
+            "s3-fips.us-west-2.amazonaws.com",
+            "bucket.s3-fips.dualstack.us-west-2.amazonaws.com",
+            "s3-fips.dualstack.us-west-2.amazonaws.com",
+            "name-123.s3-accesspoint.dualstack.us-west-2.amazonaws.com",
+            "name-123.s3-accesspoint-fips.us-west-2.amazonaws.com",
         ):
             validate_egress_url(f"https://{host}/key?X-Amz-Signature=x")
 

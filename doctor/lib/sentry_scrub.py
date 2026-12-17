@@ -15,8 +15,10 @@ REDACTED = "[redacted]"
 # where a presigned URL keeps its signature and credential. The query is
 # optional so a URL without one is consumed in a single match; required,
 # every "https://" the scan had run over was tried again as a new start,
-# quadratic in a string of them.
-URL = re.compile(r"(https?://[^\s\"'<>?#]+)(\?[^\s\"'<>]*)?")
+# quadratic in a string of them. Case-insensitive because urlparse
+# lowercases the scheme, so "HTTPS://" passes the egress check and the
+# event's request data quotes it as sent.
+URL = re.compile(r"(https?://[^\s\"'<>?#]+)(\?[^\s\"'<>]*)?", re.IGNORECASE)
 # Values dropped whole, by key: credentials, and the query string that
 # the SDK's HTTP-client breadcrumbs store bare, with no URL in front of
 # it for URL_QUERY to find.
