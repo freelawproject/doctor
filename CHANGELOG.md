@@ -26,7 +26,9 @@ Fixes:
 Changes:
  - Bump `magika` to 1.0.3.
  - Bump `centralia` to 0.0.9.
- - Bump `x-ray` to 0.4.0, which made `xray.inspect()` async.
+ - Bump `x-ray` to 1.0.0. It finds bad redactions on rotated pages and over
+   stretched text that it used to miss, and is faster on pages with many
+   rectangles. It also made `xray.inspect()` async.
  - Add `requests` as a direct dependency. It was only installed because older
    versions of `x-ray` required it.
 

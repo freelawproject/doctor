@@ -414,7 +414,7 @@ requires-dist = [
     { name = "six", specifier = ">=1.15" },
     { name = "urllib3", specifier = ">=1.25.10" },
     { name = "uvicorn" },
-    { name = "x-ray", specifier = "==0.4.0" },
+    { name = "x-ray", specifier = "==1.0.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -1245,18 +1245,22 @@ wheels = [
 ]
 
 [[package]]
-name = "pymupdf"
-version = "1.24.14"
+name = "pymupdf-lite"
+version = "2.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e0/6b/6bd735144a190d26dcc23f98b4aae0e09b259cc4c87bba266a39b7b91f56/PyMuPDF-1.24.14.tar.gz", hash = "sha256:0eed9f998525eaf39706dbf2d0cf3162150f0f526e4a36b1748ffa50bde581ae", size = 56242747, upload-time = "2024-11-19T11:20:27.202Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/a4/ef2bdba7e9f22939d5785c1ef60b4d37ed6030684ed1e4360f46c7113ba7/pymupdf_lite-2.3.tar.gz", hash = "sha256:0356f4c4573e5d76a64ab0613377b7400a3ebce211665a1019e940f7657d376e", size = 89666729, upload-time = "2026-12-18T09:23:01.015Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/62/ce/972b080c526af80577ffaa49676c05361ba152de94de3af339a2f3ac07c2/PyMuPDF-1.24.14-cp39-abi3-macosx_10_9_x86_64.whl", hash = "sha256:b3ad7a4f4b607ff97f2e1b8111823dd3797dbb381ec851c3ae4695fea6f68478", size = 19167365, upload-time = "2024-11-19T11:18:00.484Z" },
-    { url = "https://files.pythonhosted.org/packages/2c/11/8d6f4c8fca86b93759e430c4b0b7b66f8067d58893d6fe0a193420d14453/PyMuPDF-1.24.14-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:755906af4b4d693552ae5469ba682075853f4dc8a70639affd1bd6c049c5d900", size = 18417324, upload-time = "2024-11-19T11:18:34.299Z" },
-    { url = "https://files.pythonhosted.org/packages/51/69/518e6c088e20a5ded1fc658d4aec1e54c0f98f2d62d91362bd4231df9ecf/PyMuPDF-1.24.14-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:37f24108e2e18150fb8d512dcccdfa1e3d9b9dd203ffaa7ffb959bb20aea40b4", size = 19303826, upload-time = "2024-11-19T15:54:43.715Z" },
-    { url = "https://files.pythonhosted.org/packages/27/bf/203d06c68660d5535db65b6c54cacd35b950945c11c1c4546d674f270892/PyMuPDF-1.24.14-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:0de4f5ed903c2be6d0abcccdc796368939b51ce03916eb53292916e3b6ea65d6", size = 19833056, upload-time = "2024-11-19T11:19:12.057Z" },
-    { url = "https://files.pythonhosted.org/packages/77/ed/40eb23cf5e91de0510dfedb7d9feedeab5ce9691544ad09599e124a0a333/PyMuPDF-1.24.14-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:2d1b5c47df2f8055de5dedfbd3189c742188261a8c257f406378382adac94cff", size = 20963535, upload-time = "2024-11-19T11:18:55.527Z" },
-    { url = "https://files.pythonhosted.org/packages/87/2b/46af7461bd299c3f52bc5455332cc82608cea1667cd692652505fdf9308e/PyMuPDF-1.24.14-cp39-abi3-win32.whl", hash = "sha256:60a7ee7db3e0d3a4dcbe6df2781ba4487acb7e515c64ea9c857504f44effcb25", size = 14965671, upload-time = "2024-11-19T11:19:43.549Z" },
-    { url = "https://files.pythonhosted.org/packages/25/b2/82d70d9f5aea5a33e770f37e6db43ed08b5dc71b3526c5d7051689d1031e/PyMuPDF-1.24.14-cp39-abi3-win_amd64.whl", hash = "sha256:3d1f1ec2fe0249484afde7a0fc02589f19aaeb47c42939d23ae1d012aa1bc59b", size = 16257645, upload-time = "2024-11-19T11:19:23.099Z" },
+    { url = "https://files.pythonhosted.org/packages/87/d0/84c2187d341a8737d0513bc7b8835eb3d22fdc6e1a76979c3ac00de07c9f/pymupdf_lite-2.3-cp311-abi3-macosx_10_15_x86_64.whl", hash = "sha256:714fa54943534369c3fb42888be55bd721279ba23be23981b5785a00ec814799", size = 24785807, upload-time = "2026-12-18T09:21:57.676Z" },
+    { url = "https://files.pythonhosted.org/packages/24/df/03ae7a7c6c7898b2151d022d4639771f90740c5ea6fdd633a2af2dea7ee1/pymupdf_lite-2.3-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:393a976ca8e9dfc4909f6015fb6fc0bf1577ec0ff2a17d1bd506e86d399f7dec", size = 24105360, upload-time = "2026-12-18T09:22:01.488Z" },
+    { url = "https://files.pythonhosted.org/packages/00/31/5c047eeb5ae678aaca91c35167030cae8e0d00891d5b4ebac9683fd8b178/pymupdf_lite-2.3-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:7096fcc9b8950ea67114fba2dd83ce036428fdc83cf16a1fde0bf4d09e3ecab2", size = 25226345, upload-time = "2026-12-18T09:22:05.086Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/01/7a87cc72371f77f9027dad3a8eec1773ba9967a029967ccc3c62d52a9a9b/pymupdf_lite-2.3-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:70e97a2cc4c0d032be9460d78400869f3d95b689c675ef2a22cdcbfd67c38525", size = 25894651, upload-time = "2026-12-18T09:22:08.906Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/cb/988694b0dcaee5a63638d532fd05d29e5a24bccc751045604ef77cc725a4/pymupdf_lite-2.3-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:52bc33d26d308a52288a428c46d8ea640fa986ce4a9405d9cb81790ccc6a265d", size = 26126973, upload-time = "2026-12-18T09:22:12.534Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/d5/5668541c9fd70e66998db33733567d45adecb06934f6780ee535131974f0/pymupdf_lite-2.3-cp311-abi3-win32.whl", hash = "sha256:0fb953908f762a6e19df32b616dd342b0c548b5a62505a6d17fa85d170132dbc", size = 18614202, upload-time = "2026-12-18T09:22:15.956Z" },
+    { url = "https://files.pythonhosted.org/packages/23/2a/9f1de28c6be2c0e0f7ea6f54e98b94a5e00ab8a31477db53943a53b8e0b4/pymupdf_lite-2.3-cp311-abi3-win_amd64.whl", hash = "sha256:0125991892f743870e1821982c2c380e1885a525b9f842ae75878699e0c8ee29", size = 19934962, upload-time = "2026-12-18T09:22:19.547Z" },
+    { url = "https://files.pythonhosted.org/packages/33/33/e5a9754d4fed48f5b9f5c043a0729c37d89533b20dfad3e920438a429310/pymupdf_lite-2.3-cp311-abi3-win_arm64.whl", hash = "sha256:68bd16d8a7894ffc1123e27eeb5abf64f9667f50f2740360ae3cf80ff03d625d", size = 19854576, upload-time = "2026-12-18T09:22:23.035Z" },
+    { url = "https://files.pythonhosted.org/packages/39/71/aeeaf1ea54d07d28556d10218ea25e7ead91543b839427887beeb4203a92/pymupdf_lite-2.3-cp313-abi3-pyemscripten_2025_0_wasm32.whl", hash = "sha256:e653198adf1c79c95a41bf900fdec38117ed9945242f35e1bdf36d8e546ef6df", size = 18486188, upload-time = "2026-12-18T09:22:26.18Z" },
+    { url = "https://files.pythonhosted.org/packages/84/35/24b4ba88346cb2f30e2aa933d52aa7216f95d01e7b4a6fb948ffe61735f9/pymupdf_lite-2.3-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:cc3794513edd9d4a44e6f8b0fbd36ccfeef3989473fcabc63b8e97462c34493a", size = 25934752, upload-time = "2026-12-18T09:22:30.253Z" },
+    { url = "https://files.pythonhosted.org/packages/5b/46/24adee57f17342cb1ab31511b1fc3769dbfd0b9587aa54832b8e8e855345/pymupdf_lite-2.3-cp315-cp315t-manylinux_2_28_x86_64.whl", hash = "sha256:f8615edd5e120ef3eca8ea007a6e09154d0bce0f984a77903d1bb3fd876d13c3", size = 25936483, upload-time = "2026-12-18T09:22:34.436Z" },
 ]
 
 [[package]]
@@ -1600,13 +1604,13 @@ wheels = [
 
 [[package]]
 name = "x-ray"
-version = "0.4.0"
+version = "1.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx2", extra = ["http2"] },
-    { name = "pymupdf" },
+    { name = "pymupdf-lite" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/77/78/76bf9124640a06e4b9b344de75cb834223c828ae8b56f16fcf8780ff675e/x_ray-0.4.0.tar.gz", hash = "sha256:279359c1beb25e810a184a277830d1d11b0fbf2c8f2ae6d8b3b33e211f45492b", size = 18371, upload-time = "2026-10-14T21:13:55.351Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e4/69/ada260ad3e19317ba1a74713f86892d59e218414123020d2557965eac06d/x_ray-1.0.0.tar.gz", hash = "sha256:31f9888c3d617dd6531d7c368fbf6c96faf509debb5fd9666fcf9a8aa5cfa997", size = 19968, upload-time = "2026-12-28T17:36:07.382Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b9/7c/c0dad68fd76dd4e7d9000ab0528872c3c0283b72ec067e4643906524ab62/x_ray-0.4.0-py3-none-any.whl", hash = "sha256:88fc4c448dd4eae6f16ba99a2b57d8ee4d0969d7c044611afe2ec51fcfaf1e5a", size = 12450, upload-time = "2026-10-14T21:13:54.422Z" },
+    { url = "https://files.pythonhosted.org/packages/09/d2/343bd114b52ef04be024b9e1a613cd3b6c3ca61a4449eba307ab2b112051/x_ray-1.0.0-py3-none-any.whl", hash = "sha256:81bdfd5fd4e9433333d6d4c2cf8d2469185e4ece97a21da524aa774955be29ac", size = 13350, upload-time = "2026-12-28T17:36:06.504Z" },
 ]

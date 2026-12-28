@@ -35,7 +35,7 @@ dependencies = [
   "six>=1.15",
   "urllib3>=1.25.10",
   "uvicorn",
-  "x-ray==0.4.0",
+  "x-ray==1.0.0",
 ]
 
 [dependency-groups]
