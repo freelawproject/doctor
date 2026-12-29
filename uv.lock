@@ -49,14 +49,14 @@ wheels = [
 
 [[package]]
 name = "centralia"
-version = "0.0.9"
+version = "0.0.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pdfplumber" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/21/a3/857fb9b2cbe6cad8acb1f454eef95b53ac41cd2f7692a5b0497e33eedebe/centralia-0.0.9.tar.gz", hash = "sha256:6639b652fab83acf4108c95e14ee15a846fc07b1f8f82d58029a4aaa8f61e082", size = 26686578, upload-time = "2026-11-26T19:27:19.365Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/74/0c/a4f142f3edc145e61c875c05f1a9b3482693e22c4447f80ea88da27eb128/centralia-0.0.10.tar.gz", hash = "sha256:222cf636575f9145c57d89096321e302a34663c3ceaec3fe17b0683a334beb67", size = 26715324, upload-time = "2026-12-29T19:19:04.174Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/37/20/0f2994f68c8e66f3d150984879493bad28f3bdcaf7280ddc7ea878ed54b5/centralia-0.0.9-py3-none-any.whl", hash = "sha256:8f7351077e7b8fc73c6ba8af98832cd8010b5e4b33ec492ed9a345891dcb8b2c", size = 2191342, upload-time = "2026-11-26T19:27:17.478Z" },
+    { url = "https://files.pythonhosted.org/packages/05/53/f8543daa7ecb3535cd4eac485209a8811d7bb089e70462e7b5fab301e1fb/centralia-0.0.10-py3-none-any.whl", hash = "sha256:ae3e649d4839dea356fe630ff241f038b0ee65ff69f534b98ae8039e4c93b887", size = 2213285, upload-time = "2026-12-29T19:19:01.293Z" },
 ]
 
 [[package]]
@@ -382,7 +382,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "centralia", specifier = ">=0.0.9" },
+    { name = "centralia", specifier = ">=0.0.10" },
     { name = "certifi" },
     { name = "chardet", specifier = ">=3.0.4" },
     { name = "django", specifier = ">=6.0,<7" },
