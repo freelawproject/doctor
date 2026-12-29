@@ -147,8 +147,9 @@ def get_xray(path):
     :return: dictionary of bounding boxes.
     """
     try:
-        bad_redactions = xray.inspect(path)
-        return bad_redactions
+        # Run this in its own event loop, not the server's. The PDF analysis is
+        # synchronous, so it would block the server's other requests.
+        return asyncio.run(xray.inspect(path))
     except (
         OSError,
         ValueError,
