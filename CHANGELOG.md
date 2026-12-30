@@ -25,7 +25,7 @@ Fixes:
 
 Changes:
  - Bump `magika` to 1.0.3.
- - Bump `centralia` to 0.0.9.
+ - Bump `centralia` to 0.0.10.
  - Bump `x-ray` to 1.0.0. It finds bad redactions on rotated pages and over
    stretched text that it used to miss, and is faster on pages with many
    rectangles. It also made `xray.inspect()` async.
